@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Uptimist</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Tue, 01 Dec 2026 10:54:48 +0100</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Nodoosito/uptimist-releases/releases/download/v0.1.0-9/Uptimist-0.1.0-9.dmg" length="5657159" type="application/octet-stream" sparkle:edSignature="xZOGiwN0pHkUwq590x1pCNBiQX9W9l/dvf8mXDWXieL2JREndEbQKpGzI7wKKo5oduP6ZeCk5V4wHDCY21JqCQ=="/>
+        </item>
+    </channel>
+</rss>
