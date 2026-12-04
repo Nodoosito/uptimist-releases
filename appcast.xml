@@ -4,6 +4,14 @@
         <title>Uptimist</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Fri, 04 Dec 2026 09:53:31 +0100</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Nodoosito/uptimist-releases/releases/download/v0.1.0-12/Uptimist-0.1.0-12.dmg" length="5911003" type="application/octet-stream" sparkle:edSignature="1FBxSZnQU6yVIDSPM+TZ61rz2Y9/WRs5F6mUfzXvZfCalYIl0hYd/aWZykVHgDrmKBdQby4QbyOrlgRHW9OOCA=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Tue, 01 Dec 2026 14:55:25 +0100</pubDate>
             <sparkle:version>10</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
